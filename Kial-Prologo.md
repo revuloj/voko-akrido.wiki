@@ -113,8 +113,8 @@ SELECT r.nomo FROM rivero r
 JOIN malino m ON m.nomo = r.nomo;
 
 SELECT nomo FROM sinonimo;
-
 ```
+
 Vi povas elprovi SQL ĉe [SQLFiddle](http://sqlfiddle.com/).
 
 Do resume, Prologo funkcias kiel datumbazo, kie la predikatoj estas la nomoj de tabeloj aŭ rigardoj, sed kompare kun SQL la sintakso estas multe pli ŝpara kaj intuicia.
