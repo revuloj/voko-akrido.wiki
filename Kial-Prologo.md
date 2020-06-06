@@ -6,7 +6,7 @@ Multaj programoj kerne estas aplikaĵo por serĉi, pridemandi informojn el infor
 
 Se via programo precipe legas el la datumbazo kaj la aktualigo ne bezonas okazi tuje, sekurigite per transagoj, sed povas esti iel seriigita, tiam la supre detaligita aranĝo aperas sufiĉe balasta. Prologo estas samtempe datumbazo kaj programlingvo kaj medio por pridemandi la datumbazon. Cetere la sintakso por pridemandi estas agrable simpla kaj permesas paŝo-post-paŝo-procedon por trovi logikajn erarojn. Kiam en SQL trioble nestita demand-frazo ofte postulis de mi tutan antaŭtagmezon ĝis mi forigis la sintaksajn kaj semantikajn erarojn, oni povas kunkonstrui ekvivalentan demandon en Prologo ofte en malpli ol horo.
 
-Imagu ekzemple vi havas liston de riveroj, virinoj kaj viroj kaj volas eltrovi, ĉu iuj estas nomoj kaj de homo kaj de rivero. En Prolog oni difinas la liston tiel:
+Por ilustri tion, ni jen havas malgrandan liston de riveroj, virinoj kaj viroj kaj volas eltrovi, ĉu iuj estas nomoj kaj de homo kaj de rivero. En Prologo oni difinas la liston tiel:
 
 ```
 rivero(amazono).
