@@ -68,6 +68,16 @@ Kaj por demandi oni skribas jenan predikaton en Prologo:
 sinonimo(S) :-
   rivero(S), 
   (ino(S); malino(S)).
+
+% aŭ alternative per du klaŭzoj:
+
+sinonimo(S) :-
+  rivero(S), 
+  ino(S).
+
+sinonimo(S) :-
+  rivero(S), 
+  malino(S).
 ```
 
 Komo estas logika *kaj* kaj punktokomo logika *aŭ*. Alivorte ni serĉas riverojn kiuj krome (*kaj*) estas nomo de ino *aŭ* malino. Majuskloj estas variabloj, kaj se ni uzas la saman variablonomon en pluraj predikatoj, ni postulas, ke ĝi havu ĉiufoje la saman valoron. Oni nomas tion "unuigo".
