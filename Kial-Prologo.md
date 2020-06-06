@@ -80,7 +80,7 @@ sinonimo(S) :-
   malino(S).
 ```
 
-Komo estas logika *kaj* kaj punktokomo logika *aŭ*. Alivorte ni serĉas riverojn kiuj krome (*kaj*) estas nomo de ino *aŭ* malino. Majuskloj estas variabloj, kaj se ni uzas la saman variablonomon en pluraj predikatoj, ni postulas, ke ĝi havu ĉiufoje la saman valoron. Oni nomas tion "unuigo".
+Komo estas logika "*kaj*" kaj punktokomo logika "*aŭ*". Alivorte ni serĉas riverojn kiuj krome (*kaj*) estas nomo de ino *aŭ* malino. Majusklaj nomoj estas variabloj, kaj se ni uzas la saman variablonomon en pluraj predikatoj, ni tiel postulas, ke ĝi havu ĉiufoje la saman valoron. Oni nomas tion "unuigo" (komapru kun uzo de *JOIN* en SQL malsupre).
 
 Nun ni povas demandi
 
