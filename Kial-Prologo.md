@@ -82,7 +82,7 @@ sinonimo(S) :-
 
 Komo estas logika "*kaj*" kaj punktokomo logika "*aŭ*". Alivorte ni serĉas riverojn kiuj krome (*kaj*) estas nomo de ino *aŭ* malino. Majusklaj nomoj estas variabloj, kaj se ni uzas la saman variablonomon en pluraj predikatoj, ni tiel postulas, ke ĝi havu ĉiufoje la saman valoron. Oni nomas tion "unuigo" (komapru kun uzo de *JOIN* en SQL malsupre).
 
-Nun ni povas demandi
+Nun ni povas demandi:
 
 ```
 ?- sinonimo(X).
@@ -92,7 +92,7 @@ X=leno
 X=saro
 ```
 
-Se vi volas mem elrpovi vi povas fari tion ĉe la [retpaĝo SWI-ŝelo](https://swish.swi-prolog.org/). Kreu tie novan programon, metu maldekstre ĉiujn faktojn kaj la predikatdifinon de sinonimo. Kaj dekstre malsupre metu la demandon (sen ?-).
+Se vi volas mem elprovi vi povas fari tion ĉe la [retpaĝo SWI-ŝelo](https://swish.swi-prolog.org/). Kreu tie novan programon, metu maldekstre ĉiujn faktojn kaj la predikatdifinon de sinonimo. Kaj dekstre malsupre metu la demandon (sen ?-).
 
 En SQL denove tio estas pli vortriĉa esprimo:
 
