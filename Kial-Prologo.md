@@ -97,6 +97,7 @@ Se vi volas mem elrpovi vi povas fari tion ĉe la [retpaĝo SWI-ŝelo](https://s
 En SQL denove tio estas pli vortriĉa esprimo:
 
 ```
+CREATE VIEW sinonimo(nomo) AS
 SELECT r.nomo from rivero r 
 WHERE EXISTS
   (SELECT i.nomo FROM ino i WHERE i.nomo = r.nomo)
@@ -104,15 +105,16 @@ OR EXISTS
   (SELECT m.nomo FROM malino m WHERE m.nomo = r.nomo);
 
 -- aŭ
-
+CREATE VIEW sinonimo(nomo) AS
 SELECT r.nomo FROM rivero r
 JOIN ino i ON i.nomo = r.nomo
 UNION
 SELECT r.nomo FROM rivero r
 JOIN malino m ON m.nomo = r.nomo;
 ```
-
 Vi povas elprovi SQL ĉe [SQLFiddle](http://sqlfiddle.com/).
+
+Do resume, Prologo funkcias kiel datumbazo, kie la predikatoj estas la nomoj de tabeloj aŭ rigardoj, sed kompare kun SQL la sintakso estas multe pli ŝpara kaj intuicia.
 
 ## Lingvo por malskribemuloj
 
