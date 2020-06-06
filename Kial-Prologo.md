@@ -1,4 +1,4 @@
-Kelkaj konsideras Prologon mortintan lingvon, sed por kelkaj aplikoj ĝi estas tra konvena lingvo.
+Kelkaj konsideras Prologon mortintan lingvon, sed por kelkaj aplikoj ĝi estas tra konvena lingvo. Jen iom da rezonado pri tio.
 
 ## Aplikaĵo kiel informilo
 
