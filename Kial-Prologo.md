@@ -111,6 +111,9 @@ JOIN ino i ON i.nomo = r.nomo
 UNION
 SELECT r.nomo FROM rivero r
 JOIN malino m ON m.nomo = r.nomo;
+
+SELECT nomo FROM sinonimo;
+
 ```
 Vi povas elprovi SQL ĉe [SQLFiddle](http://sqlfiddle.com/).
 
