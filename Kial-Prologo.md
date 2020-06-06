@@ -6,6 +6,104 @@ Multaj programoj kerne estas aplikaĵo por serĉi, pridemandi informojn el infor
 
 Se via programo precipe legas el la datumbazo kaj la aktualigo ne bezonas okazas tuje, sekurigite per transagoj, sed povas esti iel seriigita, tiam la supre detaligita aranĝo estas sufiĉe da balasto. Prologo estas samtempe datumbazo kaj programlingvo kaj medio por pridemandi la datumbazon. Cetere la sintakso por pridemandi estas agrable simpla kaj permesas paŝo-post-paŝo-procedon por trovi logikajn erarojn. Kiam en SQL trioble nestita demand-frazo postulas tutan antaŭtagmezon ĝis ĝi funkcias, vi povas kunkonstrui ekvivalentan demandon en Prologo ofte en malpli ol horo.
 
+Imagu ekzemple vi havas liston de riveroj, virinoj kaj viroj kaj volas eltrovi, ĉu iuj estas nomoj kaj de homo kaj de rivero. En Prolog oni difinas la liston tiel:
+
+```
+rivero(amazono).
+rivero(amudarjo).
+rivero(angaro).
+rivero(danubo).
+rivero(dono).
+rivero(elbo).
+rivero(hudsono).
+rivero(induso).
+rivero(jenisejo).
+rivero(jordano).
+rivero(kamo).
+rivero(karao).
+rivero(leno).
+rivero(luaro).
+rivero(mekongo).
+rivero(mozelo).
+rivero(nilo).
+rivero(rejno).
+rivero(rodano).
+rivero(saro).
+rivero(tamizo).
+rivero(tibero).
+rivero(volgo).
+
+ino(aneto).
+ino(berto).
+ino(amazono).
+ino(leno).
+ino(saro).
+ino(sofio).
+
+malino(antono).
+malino(berto).
+malino(jordano).
+malino(tomaso).
+```
+
+En SQL oni devus skribi pli vortriĉe:
+
+```
+CREATE TABLE rivero(nomo VARCHAR(20));
+CREATE TABLE ino(nomo VARCHAR(20));
+CREATE TABLE malino(nomo VARCHAR(20));
+
+INSERT INTO rivero(nomo) VALUES('amazono');
+INSERT INTO rivero(nomo) VALUES('jordano');
+-- ktp.
+
+INSERT INTO ino(nomo) VALUES('amazono');
+-- ktp.
+INSERT INTO malino(nomo) VALUES('jordano');
+```
+
+Kaj por demandi oni skribas jenan predikaton en Prologo:
+
+```
+sinonimo(S) :-
+  rivero(S), 
+  (ino(S); malino(S)).
+```
+
+Komo estas logika *kaj* kaj punktokomo logika *aŭ*. Alivorte ni serĉas riverojn kiuj krome (*kaj*) estas nomo de ino *aŭ* malino. Majuskloj estas variabloj, kaj se ni uzas la saman variablonomon en pluraj predikatoj, ni postulas, ke ĝi havu ĉiufoje la saman valoron. Oni nomas tion "unuigo".
+
+Nun ni povas demandi
+
+```
+?- sinonimo(X).
+X=amazono
+X=jordano
+X=leno
+X=saro
+```
+
+Se vi volas mem elrpovi vi povas fari tion ĉe la [retpaĝo SWI-ŝelo](https://swish.swi-prolog.org/). Kreu tie novan programon, metu maldekstre ĉiujn faktojn kaj la predikatdifinon de sinonimo. Kaj dekstre malsupre metu la demandon (sen ?-).
+
+En SQL denove tio estas pli vortriĉa esprimo:
+
+```
+SELECT r.nomo from rivero r 
+WHERE EXISTS
+  (SELECT i.nomo FROM ino i WHERE i.nomo = r.nomo)
+OR EXISTS
+  (SELECT m.nomo FROM malino m WHERE m.nomo = r.nomo);
+
+-- aŭ
+
+SELECT r.nomo FROM rivero r
+JOIN ino i ON i.nomo = r.nomo
+UNION
+SELECT r.nomo FROM rivero r
+JOIN malino m ON m.nomo = r.nomo;
+```
+
+Vi povas elprovi SQL ĉe [SQLFiddle](http://sqlfiddle.com/).
+
 ## Lingvo por malskribemuloj
 
 ## La algoritmo estas la lingvo
