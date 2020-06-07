@@ -162,6 +162,7 @@ function chu_unua(elemento,listo) {
 listo = new Array('b','c','d');
 console.log(chu_unua('a',listo));
 // false
+
 longeco = listo.unshift('a');
 console.log(listo.join());
 // "a,b,c,d"
