@@ -174,6 +174,6 @@ console.log(elemento);
 //...
 ```
 
-Do en Prolog oni difinas predikaton unufoje kaj uzas multmaniere, iom kompareble al Esperanto, kie oni lernas vortradikon unufoje kaj per apliko de afiksoj uzas plurmaniere. Kontraŭe en ordonaj programlingvoj oni por ĉiu prilaboro de datumoj oni bezonas apartan funkcion aŭ antaŭdifinitan aŭ memdifinitan. Tio siginfas pli da lernado, pli das konsultado de manlibroj.
+Do en Prologo oni difinas predikaton unufoje kaj uzas multmaniere, iom kompareble al Esperanto, kie oni lernas vortradikon unufoje kaj per apliko de afiksoj uzas plurmaniere. Sekve kodo de Prologo estas pli kkompakta kaj en la kapon oni devas stoki malpli da lingva balasto kaj anstataŭe povas koncentriĝi pri la logiko, pri tio, kion la programo faru. Kontraŭe en ordonaj programlingvoj por ĉiu maniero de datum-prilaboro oni bezonas apartan funkcion aŭ antaŭdifinitan aŭ memdifinitan. Tio siginfas pli da lernado, pli das konsultado de manlibroj, malpli da restanta tempo por la solvenda problemo.
 
 ## La algoritmo estas la lingvo
