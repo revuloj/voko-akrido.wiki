@@ -127,9 +127,9 @@ Unuavide la predikatoj de Prologo aspektas kiel funkcioj, sed ili ne estas. Ni r
 unua(Elemento,Listo1,Listo2) :- Listo1 = [Elemento|Listo2].
 ```
 
-La diferenco estas, ke en funkcio la argumentojn oni devus doni, kaj la funkcio fine redonas unu valoron. Plie oni povas kompari tion kun proceduroj, kie parto de la argumentoj servas por redoni valorojn, sed alie en predikato oni kutime ne postulas, ke iuj argumentoj servas por enigi valrojn kaj aliaj por eligi, sed oni povas uzi ĝin en unu el pluraj manieroj (Noto: oni parte forlasas tian flekseblecon, se temas pri aretmetikaj kalkuladoj).
+La diferenco estas, ke en funkcio la argumentojn oni devus doni, kaj la funkcio fine redonas unu valoron. Plie oni povas kompari tion kun proceduroj, kie parto de la argumentoj servas por redoni valorojn. Sed alie, en predikato oni kutime ne postulas, ke iuj argumentoj servas por enigi valorojn kaj aliaj por eligi, sed ili difinas rilaton inter la argumentoj, kiun oni povas legi en pluraj manieroj. (Noto: oni parte forlasas tian flekseblecon, se temas pri aritmetikaj kalkuladoj).
 
-Do jen la eblecoj. Se ni ne estas intersitaj pri unu el la argumentoj ni uzas anstataŭ variablon nur substrekon ('_').
+Do jen ni ilustras la eblecojn. (Se ni ne estas intersitaj pri unu el la argumentoj ni uzas anstataŭ variablon nur substrekon: '_').
 
 ```
 % Ĉu *a* estas la unua elemento de la donita listo? 
