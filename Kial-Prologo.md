@@ -151,7 +151,6 @@ L = [b, c, d].
 % Ĉu la dua listo egalas al la unua, krom la unua elemento?
 ?- unua(_,[a,b,c,d],[b,d,f]).
 false.
-
 ```
 
 En ordona programlingvo vi bezonas plurajn funkciojn por tio:
@@ -162,12 +161,14 @@ function chu_unua(elemento,listo) {
 
 listo = new Array('b','c','d');
 console.log(chu_unua('a',listo));
-
+// false
 longeco = listo.unshift('a');
 console.log(listo.join());
+// "a,b,c,d"
 
 elemento = listo.shift();
 console.log(elemento);
+// "a"
 
 //...
 ```
