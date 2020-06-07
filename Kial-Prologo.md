@@ -121,4 +121,56 @@ Do resume, Prologo funkcias kiel datumbazo, kie la predikatoj estas la nomoj de 
 
 ## Lingvo por malskribemuloj
 
+Unuavide la predikatoj de Prologo aspektas kiel funkcioj, sed ili ne estas. Ni rigardu kiel ekzemplo la sekvan predikaton:
+
+```
+unua(Elemento,Listo1,Listo2) :- Listo1 = [Elemento|Listo2].
+```
+
+La diferenco estas, ke en funkcio la argumentojn oni devus doni, kaj la funkcio fine redonas unu valoron. Pli oni povas kompari tion per proceduroj, kie parto de la argumento servas por redoni valorojn, sed alie en predikato oni kutime ne postulas, ke iuj argumentoj servas por enigi valrojn kaj aliaj por eligi, sed oni povas uzi ĝin en unu el pluraj manieroj (Noto: oni parte forlasas tian flekseblecon, se temas pri aretmetikaj kalkuladoj).
+
+Do jen la eblecoj. Se ni ne estas intersitaj pri unu el la argumentoj ni uzas anstataŭ variablon nur substrekon ('_').
+
+```
+% Ĉu *a* estas la unua elemento de la donita listo? 
+?- unua(a,[a,b,c,d],_).
+true.
+
+% Aldonu la *a* en la komenco de la listo. 
+?- unua(a,L,[b,c,d]).
+L = [a, b, c, d].
+
+% Elprenu la unuan elementon de la listo kaj redonu ĝin.
+?- unua(E,[a,b,c,d],_).
+E = a.
+
+% Se *a* troviĝas en la komenco de listo, forigu ĝin.
+?- unua(a,[a,b,c,d],L).
+L = [b, c, d].
+
+% Ĉu la dua listo egalas al la unua, krom la unua elemento?
+?- unua(_,[a,b,c,d],[b,d,f]).
+false.
+
+```
+
+En ordona programlingvo vi bezonas plurajn funkciojn por tio:
+```
+function chu_unua(elemento,listo) {
+  return (elemento == listo[0])
+}
+
+listo = new Array('b','c','d');
+console.log(chu_unua('a',listo));
+
+longeco = listo.unshift('a');
+console.log(listo.join());
+
+elemento = listo.shift();
+console.log(elemento);
+
+//...
+```
+
+
 ## La algoritmo estas la lingvo
