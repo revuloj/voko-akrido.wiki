@@ -1,0 +1,1 @@
+Vd. [Overview of the SWI Prolog Command Line Debugger](https://blog.inductorsoftware.com/blog/SWIPrologTrace)
